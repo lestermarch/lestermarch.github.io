@@ -1,11 +1,18 @@
 title: Your Tech Blog
 description: Notes and deep dives
+
+baseurl: ""
 repository: lestermarch/lestermarch.github.io
 url: "https://lestermarch.github.io"
-baseurl: ""
+
 theme: minima
+minima:
+  skin: dark
+
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+
 markdown: kramdown
+
 highlighter: rouge
