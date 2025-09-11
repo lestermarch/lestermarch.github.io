@@ -1,4 +1,8 @@
 title: Your Tech Blog
+author:
+  name: Lester March
+  email: lester.march@ascent.io
+
 description: Notes and deep dives
 
 baseurl: ""
@@ -16,3 +20,11 @@ plugins:
 markdown: kramdown
 
 highlighter: rouge
+
+social_links:
+  - title: GitHub
+    icon: github
+    url: "https://github.com/lestermarch"
+  - title: LinkedIn
+    icon: linkedin
+    url: "https://www.linkedin.com/in/lestermarch/"
