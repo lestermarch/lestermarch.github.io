@@ -13,13 +13,13 @@ arguments and AzAPI actions to keep SQL admin passwords and Log Analytics keys o
 
 Why does this matter? Historically, the common pattern was to mark inputs/outputs as `sensitive`. That stops Terraform
 from echoing sensitive values to the console during deployments, which is great, but those values still end up persisted
-in state. Instead, ephemeral values are computed at deployment time, used where needed, and then **not** recorded to
-state.
+in state. Instead, ephemeral values are computed at deployment time, used where needed, and then, crucially, **not**
+persisted into state.
 
 On Azure, this lands nicely in day-to-day provisioning. Think about generating a
 [`random_password`](https://registry.terraform.io/providers/hashicorp/random/latest/docs/resources/password), storing it
 as a Key Vault Secret, and using it to provision a SQL Server. This is a classic case where you would want Terraform to
-create the value, get resources provisioned, and then forget it ever existed:
+create the value, store it in a proper secret store, get resources provisioned, and then forget it ever existed:
 
 ```terraform
 # Create a random 32 character password
