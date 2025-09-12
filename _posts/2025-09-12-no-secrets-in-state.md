@@ -42,11 +42,11 @@ resource "azurerm_mssql_server" "example" {
   location            = "uksouth"
   resource_group_name = "rg-example-uks"
 
-  administrator_login                    = "BobbyTables"
-  administrator_login_password_wo        = ephemeral.random_password.sql_administrator_password.result
-  administrator_loginpassword_wo_version = 1
-  minimum_tls_version                    = "1.2"
-  version                                = "12.0" 
+  administrator_login                     = "BobbyTables"
+  administrator_login_password_wo         = ephemeral.random_password.sql_administrator_password.result
+  administrator_login_password_wo_version = 1
+  minimum_tls_version                     = "1.2"
+  version                                 = "12.0" 
 }
 ```
 
