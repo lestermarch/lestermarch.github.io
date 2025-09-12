@@ -3,7 +3,9 @@ author:
   name: Lester March
   email: lester.march@ascent.io
 
-description: Notes and deep dives
+description: >-
+  Lester is Cloud Architect focused on Azure, Terraform, and DevOps practices.
+  Opinions are my own. Code examples are provided "as-is". Validate before use.
 
 baseurl: ""
 repository: lestermarch/lestermarch.github.io
@@ -11,20 +13,23 @@ url: "https://lestermarch.github.io"
 
 theme: minima
 minima:
+  show_excerpts: true
+
   skin: dark
+
+  social_links:
+    - title: GitHub
+      icon: github
+      url: "https://github.com/lestermarch"
+    - title: LinkedIn
+      icon: linkedin
+      url: "https://www.linkedin.com/in/lestermarch/"
 
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
 
 markdown: kramdown
-
 highlighter: rouge
 
-social_links:
-  - title: GitHub
-    icon: github
-    url: "https://github.com/lestermarch"
-  - title: LinkedIn
-    icon: linkedin
-    url: "https://www.linkedin.com/in/lestermarch/"
+hide_site_feed_link: true
